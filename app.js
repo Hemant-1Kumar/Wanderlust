@@ -67,6 +67,7 @@ app.use((req, res, next) => {
 });
 
 // User Routes
+app.use('/', userRoute);
 
 // Listing Routes
 app.use('/listings', listroute);
